@@ -38,10 +38,11 @@ El resultado queda en `dist/extension.js`.
 Con Node 24 ya activo, desde la raíz del repo ejecuta:
 
 ```bash
-npx @vscode/vsce package
+mkdir -p OUTPUT
+npm run package
 ```
 
-Ese comando vuelve a compilar y deja `cancrexo-sftp-1.0.0.vsix` en la misma carpeta.
+Esos comandos vuelven a compilar y dejan el paquete en `OUTPUT/cancrexo-sftp-1.0.0.vsix`.
 
 ## Instalación
 
@@ -49,14 +50,29 @@ Se instala desde el archivo `.vsix` (ver [Empaquetar el .vsix](#empaquetar-el-vs
 
 1. Desinstala `Natizyskunk.sftp` si la tienes. No deben estar instaladas a la vez: comparten comandos, vista y atajo.
 2. Instala el `.vsix`, de una de estas dos formas:
-    - Desde la interfaz: en Extensiones, abre el menú `…`, elige Instalar desde VSIX… y selecciona `cancrexo-sftp-1.0.0.vsix`.
+    - Desde la interfaz: en Extensiones, abre el menú `…`, elige Instalar desde VSIX… y selecciona `OUTPUT/cancrexo-sftp-1.0.0.vsix`.
     - Desde la terminal, en la raíz del repo:
 
       ```bash
-      cursor --install-extension cancrexo-sftp-1.0.0.vsix --force
+      cursor --install-extension OUTPUT/cancrexo-sftp-1.0.0.vsix --force
       ```
 
+      En VS Code el comando es `code` en lugar de `cursor`.
+
 3. Recarga la ventana con **Developer: Reload Window**. En el panel tiene que salir **Cancrexo-SFTP**, identificador `Cancrexo.cancrexo-sftp`.
+
+## Actualización
+
+No hace falta desinstalar la versión anterior: se instala la nueva encima. Al no estar en el marketplace, no se actualiza sola.
+
+1. Obtén los cambios con `git pull`. Si han cambiado las dependencias, ejecuta `npm install`.
+2. Empaqueta de nuevo (ver [Empaquetar el .vsix](#empaquetar-el-vsix)).
+3. Instala el `.vsix` igual que la primera vez (ver [Instalación](#instalación)).
+4. Recarga la ventana con **Developer: Reload Window**.
+
+Si el número de versión no ha cambiado, hay que instalar desde la terminal con `--force` para que se reemplace.
+
+Se conservan los `.vscode/sftp.json` de los proyectos y los ajustes de VS Code o Cursor.
 
 ---
 
