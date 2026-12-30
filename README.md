@@ -42,7 +42,7 @@ mkdir -p OUTPUT
 npm run package
 ```
 
-Esos comandos vuelven a compilar y dejan el paquete en `OUTPUT/cancrexo-sftp-1.0.0.vsix`.
+Esos comandos vuelven a compilar y dejan el paquete en `OUTPUT/cancrexo-sftp-X.Y.Z.vsix`, donde X.Y.Z es la versión que indica `package.json`.
 
 ## Instalación
 
@@ -50,11 +50,11 @@ Se instala desde el archivo `.vsix` (ver [Empaquetar el .vsix](#empaquetar-el-vs
 
 1. Desinstala `Natizyskunk.sftp` si la tienes. No deben estar instaladas a la vez: comparten comandos, vista y atajo.
 2. Instala el `.vsix`, de una de estas dos formas:
-    - Desde la interfaz: en Extensiones, abre el menú `…`, elige Instalar desde VSIX… y selecciona `OUTPUT/cancrexo-sftp-1.0.0.vsix`.
+    - Desde la interfaz: en Extensiones, abre el menú `…`, elige Instalar desde VSIX… y selecciona `OUTPUT/cancrexo-sftp-X.Y.Z.vsix`.
     - Desde la terminal, en la raíz del repo:
 
       ```bash
-      cursor --install-extension OUTPUT/cancrexo-sftp-1.0.0.vsix --force
+      cursor --install-extension OUTPUT/cancrexo-sftp-X.Y.Z.vsix --force
       ```
 
       En VS Code el comando es `code` en lugar de `cursor`.

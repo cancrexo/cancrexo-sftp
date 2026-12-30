@@ -1,6 +1,6 @@
 # Changelog
 
-## Sin publicar
+## 1.1.0 - 2026-12-30
 
 * Las opciones Sync del menú contextual de carpetas del Explorador (`Sync Local -> Remote`, `Sync Remote -> Local` y `Sync Both Directions`) dejan de verse por defecto, para evitar clics accidentales. Para volver a mostrarlas, activa el ajuste `sftp.showSyncOptions`. Los comandos siguen disponibles en la paleta de comandos.
 

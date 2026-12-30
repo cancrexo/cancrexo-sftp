@@ -2,7 +2,7 @@
   "name": "cancrexo-sftp",
   "displayName": "Cancrexo-SFTP",
   "description": "Sincronización SFTP/FTP para VS Code y Cursor, con context y watcher por perfil. Parte de vscode-sftp.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publisher": "Cancrexo",
   "author": "Daniel \"Cancrexo\" Prol <cancrexo@gmail.com>",
   "engines": {
