@@ -72,6 +72,11 @@
           "type": "boolean",
           "default": false,
           "description": "\"Download\" instead of \"View Content\" when open file in Remote Explorer"
+        },
+        "sftp.showSyncOptions": {
+          "type": "boolean",
+          "default": false,
+          "description": "Show the Sync options in the folder context menu of the Explorer."
         }
       }
     },
@@ -465,17 +470,17 @@
         {
           "command": "sftp.sync.localToRemote",
           "group": "sftp.sync@1",
-          "when": "sftp.enabled && explorerResourceIsFolder"
+          "when": "sftp.enabled && explorerResourceIsFolder && config.sftp.showSyncOptions"
         },
         {
           "command": "sftp.sync.remoteToLocal",
           "group": "sftp.sync@2",
-          "when": "sftp.enabled && explorerResourceIsFolder"
+          "when": "sftp.enabled && explorerResourceIsFolder && config.sftp.showSyncOptions"
         },
         {
           "command": "sftp.sync.bothDirections",
           "group": "sftp.sync@3",
-          "when": "sftp.enabled && explorerResourceIsFolder"
+          "when": "sftp.enabled && explorerResourceIsFolder && config.sftp.showSyncOptions"
         },
         {
           "command": "sftp.upload.file",

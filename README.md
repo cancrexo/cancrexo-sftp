@@ -15,6 +15,7 @@ Repositorio: https://github.com/cancrexo/cancrexo-sftp
 - **Conexión SFTP.** `close` y `end` se registran como funciones. Antes `end()` se ejecutaba al registrar el listener y Node rechazaba la conexión.
 - **Rutas locales.** `getFileSystemPath` acepta la ruta como texto o como URI, para que en Linux no falle el cálculo de la ruta relativa.
 - **`name` por perfil.** Se muestra en el Remote Explorer, el diff y las listas. `name` ya no es obligatorio en el schema.
+- **Opciones Sync en el menú de carpetas.** El ajuste `sftp.showSyncOptions` muestra u oculta juntas «Sync Local -> Remote», «Sync Remote -> Local» y «Sync Both Directions» al hacer clic derecho sobre una carpeta del Explorador. Está desactivado por defecto, para evitar clics accidentales. Los tres comandos siguen disponibles en la paleta (`Ctrl+Shift+P`).
 
 ## Cómo compilar
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## Sin publicar
+
+* Las opciones Sync del menú contextual de carpetas del Explorador (`Sync Local -> Remote`, `Sync Remote -> Local` y `Sync Both Directions`) dejan de verse por defecto, para evitar clics accidentales. Para volver a mostrarlas, activa el ajuste `sftp.showSyncOptions`. Los comandos siguen disponibles en la paleta de comandos.
+
 ## 1.0.0 - 2026-11-10
 
 Primera versión de Cancrexo-SFTP, fork de [Natizyskunk/vscode-sftp](https://github.com/Natizyskunk/vscode-sftp) v1.16.3. Repositorio: https://github.com/cancrexo/cancrexo-sftp. Identificador `Cancrexo.cancrexo-sftp`.

@@ -31,3 +31,16 @@ Change the default behavior from `View Content` to `Edit in Local` when opening 
   "name": "My Server"
 }
 ```
+
+### showSyncOptions
+Shows or hides together "Sync Local -> Remote", "Sync Remote -> Local" and "Sync Both Directions" in the folder context menu of the Explorer. They are hidden by default to avoid accidental clicks. The commands remain available in the Command Palette.
+
+| Key | Value | Default |
+| --- | --- | --- |
+| *showSyncOptions* | *boolean* | *false* |
+
+```json
+{
+  "sftp.showSyncOptions": true
+}
+```
